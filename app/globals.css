@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  height: 100%;
+  background: #0a0612;
+  color: #f5e9ff;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+.text-glow {
+  text-shadow: 0 0 8px #ff4fd8, 0 0 18px #9d4cff;
+}
+
+.bg-grid {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255,79,216,0.18), transparent 60%),
+    radial-gradient(circle at 80% 80%, rgba(157,76,255,0.22), transparent 55%),
+    linear-gradient(180deg, #0a0612 0%, #150826 100%);
+}
+
+.glitch {
+  animation: glitch 0.6s linear infinite;
+}
+@keyframes glitch {
+  0%, 100% { transform: translate(0,0); filter: hue-rotate(0deg); }
+  20% { transform: translate(-1px,1px); filter: hue-rotate(45deg); }
+  40% { transform: translate(2px,-1px); filter: hue-rotate(-45deg); }
+  60% { transform: translate(-2px,-2px); filter: hue-rotate(90deg); }
+  80% { transform: translate(1px,2px); filter: hue-rotate(-90deg); }
+}
+
+button { -webkit-tap-highlight-color: transparent; }
